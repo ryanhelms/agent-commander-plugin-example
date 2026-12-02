@@ -1,0 +1,23 @@
+{
+  "schema": 2,
+  "id": "ryanhelms.notes",
+  "version": "1.0.0",
+  "api": "1",
+  "name": "Example Notes",
+  "description": "A dependency-free Agent Commander demo with an in-memory Notes page.",
+  "runtime": { "command": ["node", "server.mjs"] },
+  "capabilities": { "ui": ["page"] },
+  "contributes": {
+    "pages": [
+      {
+        "id": "ryanhelms.notes.notes",
+        "title": "Notes",
+        "kind": "declarative",
+        "sources": ["ryanhelms.notes.figures", "ryanhelms.notes.list", "ryanhelms.notes.selected"]
+      }
+    ],
+    "nav.places": [
+      { "id": "ryanhelms.notes.place", "title": "Notes", "mark": { "symbol": "note.text" }, "page": "ryanhelms.notes.notes" }
+    ]
+  }
+}
